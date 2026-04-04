@@ -18,6 +18,12 @@ function makeRequest({ pathname, token }) {
 }
 
 describe("proxy auth guard", () => {
+  it("allows unauthenticated access to /login", () => {
+    const response = proxy(makeRequest({ pathname: "/login" }));
+
+    expect(response.headers.get("x-middleware-next")).toBe("1");
+  });
+
   it("redirects unauthenticated access from /dashboard to /login", () => {
     const response = proxy(makeRequest({ pathname: "/dashboard" }));
 
