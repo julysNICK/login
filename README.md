@@ -2,6 +2,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+## QA e GSD
+
+Para executar auditorias, validacoes e comandos GSD neste projeto, use o guia:
+
+- [README-QA-GSD.md](README-QA-GSD.md)
+
 First, run the development server:
 
 ```bash
